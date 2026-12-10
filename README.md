@@ -28,34 +28,27 @@
   <img src="assets/panels/care.svg" alt="What I care about. Clear design, fast interactions, and code that stays readable. Useful first. Better with each iteration." width="960">
 </picture>
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/panels/toolbox-mobile.svg">
+  <img src="assets/panels/toolbox.svg" alt="Tools I reach for. Language and runtime: TypeScript, Node.js. Interfaces: React, Next.js, Tailwind CSS. Backend and data: NestJS, PostgreSQL, Redis, Prisma. Delivery and experiments: Docker, GitHub Actions, Traefik, Godot." width="960">
+</picture>
+
 ## On my workbench
 
 **Asteru Studio** is where I’m turning my own ideas into products.<br>
 Early demos, small experiments, and progress go into the studio journal.
 
+<a href="https://github.com/daniarjabagin/headroom">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/panels/headroom-mobile.svg">
+    <img src="assets/panels/headroom.svg" alt="Headroom. Open source. How much of your AI coding limits is left, in your Linux top panel and macOS menu bar. Claude, Codex, Copilot, Grok and 15 more." width="960">
+  </picture>
+</a>
+
 <p>
+  <a href="https://github.com/daniarjabagin/headroom"><img src="assets/buttons/headroom.svg" alt="Headroom on GitHub" height="44"></a>
   <a href="https://t.me/asterustudio"><img src="assets/buttons/journal.svg" alt="Read the studio journal" height="44"></a>
 </p>
-
-## Tools I reach for
-
-<p>
-  <img src="assets/stack/typescript.svg" alt="TypeScript" height="30">
-  <img src="assets/stack/react.svg" alt="React" height="30">
-  <img src="assets/stack/nextjs.svg" alt="Next.js" height="30">
-  <img src="assets/stack/nodejs.svg" alt="Node.js" height="30">
-  <img src="assets/stack/postgresql.svg" alt="PostgreSQL" height="30">
-  <img src="assets/stack/docker.svg" alt="Docker" height="30">
-</p>
-
-<details>
-<summary><strong>More of the toolbox</strong></summary>
-
-- **Interfaces:** Tailwind CSS.
-- **Backend & data:** NestJS, Redis, Prisma.
-- **Delivery & experiments:** Traefik, GitHub Actions, Godot.
-
-</details>
 
 <br>
 
